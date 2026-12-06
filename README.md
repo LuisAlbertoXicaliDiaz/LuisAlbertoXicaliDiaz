@@ -1,9 +1,9 @@
 <!-- ═══════════════════ HEADER ═══════════════════ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:0D1117,50:1D267D,100:5C1BCB&text=Luis%20Alberto%20Xicali%20D%C3%ADaz&fontSize=44&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Developer%20%C2%B7%20Full-Stack%20%C2%B7%20Mobile%20%C2%B7%20QA&descSize=16&descAlignY=64&animation=twinkling&stroke=00F5FF&strokeWidth=1" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:0D1117,50:1D267D,100:5C1BCB&text=Luis%20Alberto%20Xicali%20D%C3%ADaz&fontSize=44&fontColor=FFFFFF&fontAlignY=42&desc=Desarrollador%20Web%20Jr.%20%C2%B7%20Full-Stack%20%C2%B7%20QA&descSize=16&descAlignY=64&animation=twinkling&stroke=00F5FF&strokeWidth=1" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=820&height=50&lines=%E2%9A%A1+Transformando+ideas+en+software;%F0%9F%8C%90+Full-Stack%3A+React+%C2%B7+Node+%C2%B7+PostgreSQL;%F0%9F%93%B1+Apps+multiplataforma+con+Flutter;%F0%9F%A7%AA+Calidad+y+pruebas+de+software;%F0%9F%8E%AE+Videojuegos%3A+Roblox+%C2%B7+Unity+%C2%B7+Flutter" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=820&height=50&lines=%E2%9A%A1+Transformando+ideas+en+software;%F0%9F%8C%90+Full-Stack%3A+React+%C2%B7+Next.js+%C2%B7+NestJS+%C2%B7+PostgreSQL;%F0%9F%93%B1+Apps+multiplataforma+con+Flutter;%F0%9F%A7%AA+Calidad+y+pruebas+de+software;%F0%9F%8E%AE+Videojuegos%3A+Roblox+%C2%B7+Unity+%C2%B7+Flutter" alt="Typing SVG" />
 
 <br/>
 
@@ -15,6 +15,9 @@
 
 <a href="https://github.com/LuisAlbertoXicaliDiaz">
 <img src="https://img.shields.io/badge/GitHub-LuisAlbertoXicaliDiaz-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/luis-alberto-xicali-d%C3%ADaz-08430a39a/">
+<img src="https://img.shields.io/badge/LinkedIn-Luis%20Alberto%20Xicali%20D%C3%ADaz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:luis.xicali.diaz@gmail.com">
 <img src="https://img.shields.io/badge/Email-Escr%C3%ADbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -36,7 +39,7 @@
 
 Desarrollador de software apasionado por **construir soluciones que resuelvan problemas reales** y por asegurar que funcionen como deben. Me muevo entre el desarrollo y la calidad: me gusta crear, pero también probar, romper y mejorar.
 
-He construido plataformas web full-stack con chat en tiempo real, portales de empleo con despliegue en la nube, apps móviles en Flutter, herramientas de escritorio en Python y videojuegos.
+Actualmente desarrollo en equipo el **sistema de seguimiento de posgrado del INAOE**, donde soy responsable de la API con **NestJS, Prisma y PostgreSQL**. También he construido plataformas web full-stack con chat en tiempo real, portales de empleo con despliegue en la nube, apps móviles en Flutter, herramientas de escritorio en Python y videojuegos.
 
 <img src="https://img.shields.io/badge/🎓_Ing._en_Desarrollo_y_Gesti%C3%B3n_de_Software-7B2FF7?style=flat-square" />
 <img src="https://img.shields.io/badge/💻_TSU_en_Desarrollo_de_Software_Multiplataforma-00C9FF?style=flat-square" />
@@ -51,7 +54,13 @@ He construido plataformas web full-stack con chat en tiempo real, portales de em
 
 ### 🧪 Experiencia
 
-**Junior QA Analyst Intern** · eScire México
+**Desarrollador Backend (API)** · Proyecto INAOE · nov. 2026 – actualidad
+
+- 🔐 API REST con NestJS, Prisma y PostgreSQL; JWT y permisos por rol
+- 🧾 Historial de cambios, reportes en Excel/PDF y entorno con Docker
+- 🔁 Git Flow con Pull Requests, revisión con linters y pruebas con Vitest
+
+**Junior QA Analyst Intern** · eScire México · may.–ago. 2025
 
 - 🔍 Pruebas y validación de software
 - 🧬 Diseño de casos de prueba
@@ -84,6 +93,23 @@ He construido plataformas web full-stack con chat en tiempo real, portales de em
 <h2 align="center">🚀 Proyectos destacados</h2>
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🎓 Sistema de Seguimiento de Posgrado · INAOE
+Sistema web que reemplaza las hojas de Excel de la Coordinación de Posgrado: seguimiento de cada alumno con **roles** (coordinación, asesor, alumno y evaluador externo), **historial inmutable** de cambios, actas foliadas y **reportes en Excel y PDF**. Proyecto en equipo de 2 desarrolladores; soy responsable de la **API** (autenticación JWT, permisos por rol y por relación con el alumno, migraciones versionadas). *Repositorio privado.*
+
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
+<img src="https://img.shields.io/badge/En%20desarrollo-FFB000?style=flat-square" />
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -192,11 +218,11 @@ Plataforma web que conecta estudiantes y jóvenes profesionales con empresas: b�
 
 | Área | Tecnologías |
 |:---:|:---:|
-| **🎨 Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,angular&theme=dark" /> |
-| **⚙️ Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,django,python,dotnet,cs&theme=dark" /> |
+| **🎨 Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,angular&theme=dark" /> |
+| **⚙️ Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,django,python,dotnet,cs&theme=dark" /> |
 | **📱 Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" /> |
 | **🗄️ Datos** | <img src="https://skillicons.dev/icons?i=postgres,prisma,mysql,mongodb,firebase,supabase&theme=dark" /> |
-| **☁️ Cloud y herramientas** | <img src="https://skillicons.dev/icons?i=azure,vercel,git,github,postman,vscode,visualstudio&theme=dark" /> |
+| **☁️ Cloud y herramientas** | <img src="https://skillicons.dev/icons?i=docker,azure,vercel,git,github,postman,vscode,visualstudio&theme=dark" /> |
 | **🎮 Game Dev** | <img src="https://skillicons.dev/icons?i=unity,cs&theme=dark" /> <img height="48" src="https://img.shields.io/badge/Roblox%20%C2%B7%20Luau-000000?style=for-the-badge&logo=roblox&logoColor=white" /> |
 
 <br/>
@@ -206,6 +232,7 @@ Plataforma web que conecta estudiantes y jóvenes profesionales con empresas: b�
 <img src="https://img.shields.io/badge/Functional%20Testing-7B2FF7?style=for-the-badge&logo=checkmarx&logoColor=white" />
 <img src="https://img.shields.io/badge/Test%20Cases-00C9FF?style=for-the-badge&logo=testinglibrary&logoColor=white" />
 <img src="https://img.shields.io/badge/Bug%20Reporting-FF4D8D?style=for-the-badge&logo=bugsnag&logoColor=white" />
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" />
 
 </div>
 
